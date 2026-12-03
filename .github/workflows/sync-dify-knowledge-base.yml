@@ -1,0 +1,63 @@
+name: Sync FAQ to Dify knowledge base
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'en-us/**/*.md'
+      - 'ja/**/*.md'
+      - 'en-us-second-reply/**/*.md'
+      - 'ja-second-reply/**/*.md'
+      - 'scripts/sync-dify-dataset.mjs'
+      - '.github/workflows/sync-dify-knowledge-base.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dify-faq-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      DIFY_API_BASE: ${{ secrets.DIFY_API_BASE || 'https://dify.switchbot.work/v1' }}
+      DIFY_API_KEY: ${{ secrets.DIFY_API_KEY }}
+      DIFY_DATASET_ID: ${{ secrets.DIFY_DATASET_ID }}
+    steps:
+      - name: Check out the FAQ repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate required secrets
+        shell: bash
+        run: |
+          test -n "$DIFY_API_KEY"
+          test -n "$DIFY_DATASET_ID"
+
+      - name: Synchronize all FAQ files
+        if: ${{ github.event_name == 'workflow_dispatch' || github.event.before == '0000000000000000000000000000000000000000' }}
+        run: node scripts/sync-dify-dataset.mjs --full
+
+      - name: Synchronize changed FAQ files
+        if: ${{ github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000' }}
+        shell: bash
+        run: |
+          mapfile -t files < <(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}")
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "No changed files."
+            exit 0
+          fi
+          args=()
+          for file in "${files[@]}"; do
+            args+=(--changed-file "$file")
+          done
+          node scripts/sync-dify-dataset.mjs "${args[@]}"
