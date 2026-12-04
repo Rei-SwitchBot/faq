@@ -56,6 +56,13 @@ jobs:
             echo "No changed files."
             exit 0
           fi
+          for file in "${files[@]}"; do
+            if [ "$file" = "scripts/sync-dify-dataset.mjs" ] || [ "$file" = ".github/workflows/sync-dify-knowledge-base.yml" ]; then
+              echo "Sync workflow changed; rebuilding all FAQ chunks."
+              node scripts/sync-dify-dataset.mjs --full
+              exit 0
+            fi
+          done
           args=()
           for file in "${files[@]}"; do
             args+=(--changed-file "$file")
