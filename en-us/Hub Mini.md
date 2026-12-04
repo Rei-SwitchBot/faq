@@ -994,8 +994,6 @@ SwitchBot Hub Mini purchased from:
 ---
 ### Hub Mini connected to Wi-Fi but failed to connect to internet during setup
 
-Updated 2022.09.19
-
 Applicable products: SwitchBot Hub Mini
 
 SwitchBot app version: 6.14.1 or newer
