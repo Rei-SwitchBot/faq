@@ -1,6 +1,6 @@
 ---
 
-## Lock Ultra Max JP
+## ロックUltra Max
 
 ---
 ### お客様に必要な付属品を追加発送する方法
