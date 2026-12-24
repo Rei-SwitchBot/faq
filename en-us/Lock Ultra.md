@@ -16,6 +16,11 @@ No, we don't recommend using Lock Pro's magnet with Lock Ultra. Since Ultra has 
 A dedicated magnet accessory for Lock Ultra will be available soon, stay tuned!
 
 ---
+### Do I Need Two Magnets for SwitchBot Lock Ultra in Dual Lock (Twin Lock) Mode?
+
+No. When you pair two SwitchBot Lock Ultra devices on the same door in Dual Lock mode, you can use just one magnet to detect whether the door is open or closed.
+
+---
 ### Can Two SwitchBot Lock Ultra Devices Be Set up for Dual Lock?
 
 Only the US and JP versions of Lock Ultra can be paired to create a dual lock. 
