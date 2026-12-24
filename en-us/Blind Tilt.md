@@ -894,3 +894,13 @@ Last Updated: 2026 Jul 31
 Currently, adding, pairing, and using Blind Tilt with Remote Button must be completed through the SwitchBot App. Once they are paired, you can use Remote Button to control Blind Tilt directly.
 
 For the best experience, we recommend using Remote Button together with the SwitchBot App.
+
+---
+### How can I check whether Blind Tilt is related to PS5 controller lag or headset distortion?
+
+To check whether Blind Tilt may be related to the PS5 controller input issues and intermittent audio distortion, compare how the devices perform while Blind Tilt is off and after it is powered back on.
+
+1. Turn Blind Tilt completely off for several hours. Use your PS5 controller and Sony INZONE headset as usual, and check whether the issues occur. Do not disassemble Blind Tilt or remove its batteries.
+2. Power Blind Tilt back on and continue testing. Check whether the issues return and compare the results with the time it was off.
+
+These symptoms alone do not establish that Blind Tilt is causing interference.

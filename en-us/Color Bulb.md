@@ -835,3 +835,20 @@ Regarding this issue, could you please check the following points?
 5. Power on and off the Color Bulb 8 times to do the factory reset.
 https://support.switch-bot.com/hc/en-us/articles/4416605563415
 6. Remove the Color Bulb from SwitchBot app and add it again.
+
+---
+### Why does my Color Bulb turn off on its own?
+
+Please test the Color Bulb on its own, without grouping it with other devices, and check whether it still turns off by itself after being on for a while.
+
+If it still turns off, switch off power to the light fixture before moving the bulb. Then try the same bulb in a different fixture or socket, still on its own and ungrouped, and check whether the issue happens again.
+
+---
+### Can a Motion Sensor control a group of Color Bulbs over Bluetooth?
+
+Bluetooth local automations with the Motion Sensor can control only one Color Bulb. Groups of bulbs can only be controlled via IoT.
+
+---
+### Why can’t I find my Color Bulb after its blue light flashes and goes out?
+
+Allow the SwitchBot App to access Bluetooth and location. Turn the bulb off and back on, then scan again. If it still does not appear, reset the bulb and retry setup.

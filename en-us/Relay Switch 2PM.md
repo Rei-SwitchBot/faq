@@ -54,10 +54,16 @@ Related Product: SwitchBot Relay Switch 1PM, SwitchBot Relay Switch 2PM, SwitchB
 
 ---
 ### What should I do if I can’t add the Relay Switch?
-
 Last Updated: 2026 Jul 7
 
 Related Product: SwitchBot Relay Switch 1PM, SwitchBot Relay Switch 2PM, SwitchBot Relay Switch 1
 
+For Relay Switch 2PM, first install SwitchBot app version 9.4 or later from the official app store and retry. Use only the external switch for pairing. Do not open the unit or touch the wiring.
+
 1. If you can’t add the Relay Switch to the app, first try putting the Relay Switch into pairing mode. To do this, turn the external physical switch on and off 8 times in a row. Once the device enters pairing mode, follow the setup process to add the Relay Switch again.
 2. If that doesn’t work, try resetting the Relay Switch’s backend cache. To do this, either turn the external physical switch on and off 20 times within 20 seconds to restore factory settings, or press and hold the device button for 15 seconds. After the factory reset is complete, follow the setup process to add the Relay Switch again.
+
+---
+### Why doesn't the app show the new roller shutter position after I use the physical switch?
+
+On Relay Switch 2PM in roller shutter mode, confirm that calibration is complete. Update to the latest available firmware, operate the shutter with the physical buttons and check the position in the app again.

@@ -787,3 +787,13 @@ Last Updated: 2026 Aug 6
 
 1. Make sure the device power cable is connected correctly and plugged in securely.
 2. If the issue persists, please record a video of the restarting process.
+
+---
+### Why won't my Air Purifier light up or respond to the buttons?
+
+Inspect the power cord first. If it is damaged, stop using the purifier and do not power it on again. Otherwise, connect the supplied cord firmly, test another working outlet and make sure the air inlet cover is seated correctly.
+
+---
+### What if my Air Purifier on firmware V2.7 won’t connect to Apple Home?
+
+If the firmware is V2.7, check for an available update to V3.2 or later in the SwitchBot App. Install it if available and try adding the purifier to Apple Home again.

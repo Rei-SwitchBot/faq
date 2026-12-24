@@ -374,3 +374,27 @@ Regarding this issue, could you please check the following points?
 2. Please watch the video to gently pat the bumper and see if it helps with the issue.
 https://drive.google.com/file/d/1hvdXy2B3gFSS0A6By0bWYCsdF6C6mtPx/view?usp=drivesdk
 
+---
+### Why can't my K10+ Pro Combo return to the station?
+
+Remove any protective film from the station. Leave 0.5 to 1 m free on each side and 1.5 m in front. Clear the route, place the robot about 1 m in front of the station and tap Recharge on its control page. Check whether it docks and starts charging.
+
+---
+### Why did K10+ Pro Combo skip a room?
+
+Check the cleaning history and whether the door was closed or the entrance was blocked. Leave the entrance clear for the next run. If the robot still skips the room, take a screenshot of the cleaning record and note the room and approximate time.
+
+---
+### Why can't K10+ Pro Combo create a map or find a saved map?
+
+Check for firmware updates, restart the SwitchBot app, turn Bluetooth off and back on, then restart your phone. Check the map again. If the problem persists, note the firmware version and take a screenshot of any mapping error.
+
+---
+### How do I troubleshoot K10+ Pro Combo navigation on multiple floors?
+
+Restart the SwitchBot app, turn Bluetooth off and on, then restart your phone. Switch to the map for the current floor and try cleaning again. If the route is still wrong, record the map switch and the route shown in the app.
+
+---
+### Why is the K10+ Pro Combo fan making an unusual noise during cleaning?
+
+Check for airflow at the outlet. Change the suction level in the app and compare the sound and airflow. Note whether both increase together and how often an error occurs.

@@ -49,23 +49,25 @@ Please enable Quick Unlocking feature by going to SwitchBot app -> Keypad Vision
 
 ---
 ### Troubleshooting SwitchBot Keypad Vision Pro Won't Power on
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+Turn the rear power switch off and on. If there is no response, connect the charging cable and check whether the keypad responds while plugged in. If it does, charge it fully. Do not attempt a firmware update while the app cannot connect.
+
 1. Please charge the Keypad Vision Pro for over an hour.
 2. Please turn on the power button located on the back of the Keypad Vision Pro.
 
 
 ---
 ### Troubleshooting SwitchBot Keypad Vision Pro Battery Drains Very Quickly
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+Check whether Fast Unlock is enabled. Also check whether face recognition wakes automatically, manually or on a schedule. For a custom schedule, note the active hours when comparing battery use.
+
 1. Make sure tigger face recognition has been set to either manual or automatic activation at a specified time. If set to automatic, face recognition will be activated just by passing in front of the device, increasing battery consumption.
 Setting method: Go to SwitchBot App -> Keypad Vision Pro -> Gear Icon -> Face Entry Settings -> Tigger Face Recognition -> Manual
 [https://support.switch-bot.com/hc/en-us/articles/33066333360919](https://support.switch-bot.com/hc/en-us/articles/33066333360919-How-to-Set-SwitchBot-Keypad-Vision-Keypad-Vision-Pro-to-Automatically-Wake-Up-at-a-Specific-Time)
-2. Please check if there is any available firmware by going to SwitchBot App → Keypad Vision Pro → Gear Icon → Firmware & Battery. If necessary, perform the firmware update near the device.  
-Note:  
+2. Please check if there is any available firmware by going to SwitchBot App → Keypad Vision Pro → Gear Icon → Firmware & Battery. If necessary, perform the firmware update near the device.
+Note:
 After upgrading the firmware, please fully charge the device before use.
 
 
@@ -646,3 +648,13 @@ Last Updated: 2026 Aug 19
 1. The Bluetooth signal may be affected by interference. Try reducing interference from nearby 2.4 GHz devices.
 2. If you are controlling the lock remotely through a Hub series product, check whether the Hub’s network connection is stable.
 3. Try switching to Fast Unlock Mode. Please note that this may increase device power consumption.
+
+---
+### What if sunlight interferes with face or palm vein recognition on Keypad Vision Pro?
+
+If Keypad Vision Pro is installed too low and face or palm vein recognition is unreliable in direct sunlight or when side light causes uneven lighting on your face, try raising the device to about 1.4 m and check whether recognition improves.
+
+---
+### Why do time-limited Keypad Vision Pro credentials sometimes fail when permanent codes work?
+
+Check the validity period, time zone and failure time. After the device clock is synchronized, create a temporary test code and test it during its validity period without deleting existing codes. Record the result, not the code. Never share passcodes or credential contents.

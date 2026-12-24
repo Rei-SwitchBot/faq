@@ -365,3 +365,15 @@ SwitchBotアプリ→該当Bluetooth通信デバイス→歯車マーク→設�
 - [ハブ3](https://www.switchbot.jp/products/switchbot-hub3)
 - [ハブ4](https://www.switchbot.jp/products/switchbot-hub4)
 - [AIハブ](https://www.switchbot.jp/products/switchbot-aihub)
+
+---
+### AIハブのBLE ProxyはGATT接続を同時に何台まで利用できますか？
+
+AIハブは、最大4台のGATT接続に同時に対応しています。5台目のデバイスが接続されると、最も長く使用されていないクライアントが非同期で切断されます。
+
+---
+### AIハブの /device/services が成功してもデータがnullになるのはなぜですか？
+
+現行バージョンでは、これらのエラー状態を区別できません。`POST /device/connect` の応答は、成功（`code 100`）または失敗（`connect failed`）の2種類のみです。
+
+デバイスの接続が成功し、サービスの検出が完了するまでは、`/device/services` のデータは `null` になります。このエンドポイントは接続状態を確認せず、直接 `code 100` を返します。

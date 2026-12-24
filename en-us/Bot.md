@@ -1172,7 +1172,6 @@ If the original 3M adhesive tape loses adhesion, you can remove it from your Bot
 
 ---
 ### What to Do When Third-party Service for SwitchBot Bot Is Unavailable
-
 Last Updated: Oct 27th, 2023
 
 Related Products: SwitchBot Bot, SwitchBot Hub Mini, SwitchBot Hub 2
@@ -1180,6 +1179,8 @@ Related Products: SwitchBot Bot, SwitchBot Hub Mini, SwitchBot Hub 2
 SwitchBot App Version: 7.7.1 or newer
 
 Firmware Version: SwitchBot Bot: 2.9 or newer, SwitchBot Hub Mini: 5.4-3.8 or newer, SwitchBot Hub 2: 1.0-0.9
+
+For error 190, move Bot close to Hub Mini with no wall between them. Retry the same third-party command. If it fails again, note the time, action and exact error message.
 
 1． Make sure your SwitchBot App version is up to date.
 
@@ -1197,7 +1198,7 @@ Firmware Version: SwitchBot Bot: 2.9 or newer, SwitchBot Hub Mini: 5.4-3.8 or ne
 
 6． Please unplug SwitchBot Hub Mini or Hub 2, wait for 10 minutes, and then power it back on before attempting to use it again.
 
-7． If this does not work, please contact us. We would appreciate it if you could provide us with the following information when you contact us.
+7． If the issue persists, record the following details:
 
 ‐Distance between SwitchBot Bot and SwitchBot Hub Mini/Hub 2
 
@@ -1739,3 +1740,8 @@ If you accidentally press and hold the button, remove and reinstall the battery.
 **Try repairing the firmware:** Remove the battery. While holding down the internal reset button, reinstall the battery. In the SwitchBot App, go to **Profile → Firmware Repair**. If **Repair Bot Firmware** appears, follow the instructions to repair the firmware.
 
 If the Issue Persists
+
+---
+### Can I delete Bot history in the SwitchBot app?
+
+No. The app currently does not let you delete Bot history yourself.

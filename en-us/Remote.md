@@ -605,3 +605,18 @@ Important Note:
 2. Matter-compatible hubs: Hub Mini Matter Enabled, Hub 2, Hub 3, AI Hub.
 3. In Apple Home, the Remote generally appears under the name "matter accessory". You need to register a SwitchBot scene to SwitchBot Remote using the SwitchBot App first and then set up Apple Automation. At this time, it is not possible to delete the scene that has been previously registered to the Remote. We apologize for any inconvenience caused by the simultaneous triggering of SwitchBot scenes when using the Remote to control devices in Apple Home.
 
+---
+### Why does Remote light up green without moving Lock Pro?
+
+If the Remote’s raised button is assigned to unlock and Lock Pro is already unlocked, pressing that button again will only trigger the indicator light and sound; the lock will not move. Please first check the button assignment and Lock Pro’s actual position. If the response is unexpected, record how the lock responds to the raised and recessed buttons in turn. Note the time and check the lock's local history.
+
+---
+### Why can't Remote V4.9 pause Curtain 3, or why does it stop at 50%?
+
+If your Remote V4.9 cannot pause Curtain 3, or a button’s full-open/full-close action has changed to 50%, please check and reset the button actions:
+
+1. Check whether the Remote buttons linked to Curtain 3 are still set to “Fully open” and “Fully close,” or whether either action shows 50%.
+2. Set the corresponding buttons to “Fully open” and “Fully close” again, then save the settings.
+3. While the curtain is moving, press the same button again and check whether it pauses.
+
+If the issue persists, record the button settings and curtain movement on video.

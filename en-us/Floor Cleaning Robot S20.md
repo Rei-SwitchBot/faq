@@ -3423,3 +3423,7 @@ Tips:
 1. Wait 5 to 10 seconds, then the S20 will announce the success of Bluetooth pairing.
 2. If pairing fails, restart the S20 and try again following the steps above.
 
+---
+### What if my S20 ignores commands or the app shows the wrong state?
+
+Restart the S20 and try the command again. Compare the robot's actual state with the app. If the mismatch or lack of response continues, take a screenshot showing the command and status.

@@ -73,3 +73,11 @@ When removing the device, select **Save Digital Life** to preserve its growth pr
 Please add a new device and restore Digital Life within this period. It cannot be restored after the retention period expires.
 
 Each saved profile can only be restored once. If you do not select **Save Digital Life** when removing the device, the associated data will be deleted.
+
+---
+### Why does the KATA Friends Mini charging light stay red at full charge?
+
+When KATA Friends Mini is charging while powered on, the indicator stays red even after the battery is full. This is normal and does not mean the device is not fully charged.
+
+1. Check the remaining battery level on the KATA Friends Mini device page in the SwitchBot app.
+2. If you want the indicator to show when charging is complete, turn off the device before charging. The indicator turns green when charging is complete.

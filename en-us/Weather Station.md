@@ -285,9 +285,10 @@ To display the data source from SwitchBot Meter products on the E-Ink Home Dashb
 
 ---
 ### Troubleshooting SwitchBot E-Ink Home Dashboard Fails to Connect to Wi-Fi and Cannot Be Added to the SwitchBot App
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+Only if the device shipped with V16 and is stuck on the logo or “Please add in the app,” hold the rear button for five seconds until the top-right white light flashes. For ordinary pairing, use the two-second procedure below.
+
 1. Please use the latest version of the SwitchBot app from the app store. You may not be able to pair with the beta version.
 2. Press the button on the back of the E-Ink Home Dashboard for 2 seconds to enter pairing mode.
 3. If your home Wi-Fi router supports both 5GHz and 2.4GHz frequencies, please connect to the 2.4GHz network.
@@ -319,11 +320,12 @@ After holding the button on the back of the device for 15 seconds, the screen wi
 
 ---
 ### Troubleshooting: SwitchBot E-Ink Home Dashboard Does Not Display Personal Calendar Schedules.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+If events appear on the calendar page but not on Home, open Home customization. Check the calendar source separately for the three upcoming events widget and the next event widget. Sync the customized page to the device. If it remains blank, capture each widget's settings.
+
 1. Please use the latest version of the SwitchBot app from the app store. Issues may occur with the beta version.
-2. Check for any available firmware updates by going to SwitchBot app 鈫?E-Ink Home Dashboard 鈫?Gear icon 鈫?Firmware & Battery. If needed, update the firmware to the latest version located near the device.
+2. Check for any available firmware updates by going to SwitchBot app → E-Ink Home Dashboard → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
 3. Make sure that your personal calendar is synchronized with the E-Ink Home Dashboard by using the ICS file format URL.
 4. Verify the validity of the ICS file format URL. If it is no longer valid, obtain the URL again.
 Note: If you can paste the URL into a browser and successfully download the ICS file, then the URL is valid. If you cannot download it, the URL is invalid. (For iOS Calendar, remember to change the prefix "webcal" to "https".)
@@ -472,11 +474,12 @@ The bottom of the screen displays practical health and lifestyle advice based on
 
 ---
 ### Troubleshooting: SwitchBot E-Ink Home Dashboard Shows Data Download Failed.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+If only calendar schedules are stale on firmware V16 or V19, a factory reset will not fix that issue. Skip the reset below and check for an available firmware update instead. For other download failures, use the following steps.
+
 1. Please use the latest version of the SwitchBot app from the app store. Issues may occur with the beta version.
-2. Check for any available firmware updates by going to SwitchBot app 鈫?E-Ink Home Dashboard 鈫?Gear icon 鈫?Firmware & Battery. If needed, update the firmware to the latest version located near the device.
+2. Check for any available firmware updates by going to SwitchBot app → E-Ink Home Dashboard → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
 3. Press and hold the button on the back of the E-Ink Home Dashboard for 15 seconds to reset it.
 4. Using a reset pin or a thin tool, press and hold the reset hole for 3 seconds until the indicator lights up to reboot the device.
 
@@ -539,7 +542,6 @@ Related Product: SwitchBot E-Ink Home Dashboard
 
 ---
 ### What Should I Do if E-Ink Home Dashboard Fails to Charge?
-
 Last Updated: 2026 Nov 26
 
 Related Product:** E-Ink Home Dashboard
@@ -547,6 +549,8 @@ Related Product:** E-Ink Home Dashboard
 1. Connect E-Ink Home Dashboard to a power source.
 2. Press and hold the button on the back of the device for 2 seconds.
 3. Check the indicator in the upper-right corner of the device. If it lights up, charging has started successfully.
+
+If the battery has been depleted for a long time, leave the power cable connected. Hold the rear button for about two seconds and check for a flashing light. Only repeat if the light goes out. Limit this to two or three attempts in total.
 
 ---
 ### How Do I Configure the Buttons on E-Ink Home Dashboard on the Web?
@@ -615,3 +619,12 @@ Firmware Version:** V22 or later
 4. Tap **Add**, select the page you want to display, and set the update time.![](https://support.switch-bot.com/hc/article_attachments/43721396414999)
 5. Tap **Save** to complete the setup.![](https://support.switch-bot.com/hc/article_attachments/43721372062999)
 6. After completing the setup, press and hold the button on top of the device for two seconds to refresh the device and apply the latest scheduled image update settings.
+
+---
+### Why doesn't the E-Ink Home Dashboard custom page refresh after a successful API call?
+
+If `customPutComponent` returns `statusCode:100 (success)` but the E-Ink Home Dashboard custom page does not show the latest content, first press and hold the button on top of the device for about 2 seconds to refresh the page.
+
+1. Update the E-Ink Home Dashboard firmware to V22.
+2. Log in to the Web platform and configure the target custom page to retrieve content automatically at the scheduled time.
+3. Use Google Apps Script to call `customPutComponent` and update the content. Do not press the button on top of the device during this check. Confirm whether the latest content appears on the screen at the scheduled time.

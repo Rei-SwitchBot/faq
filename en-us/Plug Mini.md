@@ -571,7 +571,6 @@ The link will be automatically established.
 
 ---
 ### SwitchBot Plug Mini is displaying incorrect current/voltage/power, what should I do?
-
 Updated 2022.10.09
 
 Applicable to: SwitchBot Plug Mini
@@ -579,6 +578,8 @@ Applicable to: SwitchBot Plug Mini
 App version: 6.16 or newer
 
 Firmware version: V1.4 or newer
+
+For the US HomeKit-enabled Plug Mini, turn on the plug and run the connected appliance. Compare voltage, current and power on the device details page with the Home screen. The Home screen refreshes only after a change reaches a threshold. If only that screen lags, use the details page for current readings.
 
 1. Make sure your SwitchBot app version is up to date.
 

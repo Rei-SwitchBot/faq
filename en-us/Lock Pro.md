@@ -1600,12 +1600,10 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting The Locking and Unlocking Time Shown on SwitchBot App Doesn’t Match Reality
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
-1. Please check for any available firmware updates by going to SwitchBot app → Lock Pro → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device. After the firmware update is complete, please recalibrate youre Lock Pro before use.
-2. Long press the Lock Pro on the app to delete it and then re-add it to see if it helps.
-Important Note: Deleting and re-adding the Lock Pro will clear all previous logs.
+1. Please check for any available firmware updates by going to SwitchBot app → Lock Pro → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device. After the firmware update is complete, please recalibrate your Lock Pro before use.
+2. Check the time zones on your phone and Lock Pro. After synchronizing the clock, lock or unlock once and compare the new log with the actual time. If they match, stop here. Removing and re-adding Lock Pro permanently erases its history. Only consider that step if the discrepancy persists and you accept the loss of all previous logs.
 
 
 ---
@@ -1798,9 +1796,10 @@ Note: Depending on the lot, the latest firmware versions for the lock are 7.0 an
 
 ---
 ### Troubleshooting SwitchBot Lock Pro Auto-Lock Stops Working
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+For a US Lock Pro that locks slowly after closing, check that the magnet's white line faces the lock. During door calibration, leave the door about 10 cm open when prompted and keep metal objects such as phones and watches at least 30 cm from the lock.
+
 1. Make sure that auto-lock is turned on by going to SwitchBot app → Lock → Gear Icon → Auto-Lock.
 2. When installing the magnet, please attach it to the door frame with the side containing the white mark or the opposite side facing the lock body as shown in the figure below.
 Note: The side with double-sided tape and the opposite side can't be detected.
@@ -1812,15 +1811,12 @@ Note: The side with double-sided tape and the opposite side can't be detected.
 <img width="672" height="442" alt="image" src="https://github.com/user-attachments/assets/46bff786-1ab9-4572-a197-819d03ad1184" />
 
 4. Make sure that you are using the latest* firmware version of your Lock. If not, please update the firmware near your device by going to SwitchBot App -> Lock -> Gear Icon -> Firmware & Battery.
-Note: Depending on the lot, the latest firmware versions for the lock are 7.0 and 7.1. Both are the latest versions and there are no differences in usage. If you have version 7.0, there is no need to update to version 7.1. If you have a version older than 7.0, feel free to contact us to request a firmware update.
- 
+Note: Depending on the lot, the latest firmware versions for the lock are 7.0 and 7.1. Both are the latest versions and there are no differences in usage. If you have version 7.0, there is no need to update to version 7.1.
+
 5. After updating, recalibrate your Lock.
 *SwitchBot app -> Lock -> gear icon in the upper right corner ->recalibrate
- 
-6. Delete the Lock from your app and then re-add it.
-Long press your Lock icon on the app to delete it.
-Remove the batteries and then reinsert them.
-Add Lock to the app again.
+
+6. Only consider removing and re-adding the lock if the issue persists and you accept that its history will be erased.
 
 
 ---
@@ -2465,3 +2461,22 @@ Regarding this issue, could you please check the following points?
 Remove the Lock Pro from the door, then pull out the thumb turn holder as demonstrated in the video. Check whether the connecting screw is loose or missing. If the screw is loose, hold the dial knob and tighten it by turning clockwise (to loosen, turn counterclockwise).
 https://drive.google.com/file/d/1dYaLKNkVA-DQ_iVMP87gphxOXmT62AOs/view?usp=drivesdk
 
+---
+### Why did the battery percentage on my EU Lock Pro go up during use?
+
+Cold conditions can lower the displayed level, which may rise again as the temperature returns to normal. Check for 1.5 V AA alkaline batteries or the official rechargeable pack. Lock or unlock electronically once, then check the reading again.
+
+---
+### Can Home Assistant identify how Lock Pro Matter Enabled was unlocked over native Matter?
+
+With the native Matter integration in Home Assistant, Lock Pro Matter Enabled (W8102001) reports lock, unlock, and lock/door status. It does not support PIN-only authentication without unlocking, Non-Access User, or authentication events that distinguish PIN, NFC, fingerprint, app, or manual unlocking. Therefore, Home Assistant cannot identify the unlock method or use a keypad code to disarm without unlocking through this integration.
+
+---
+### What if my phone cannot connect to Lock Pro over Bluetooth to unlock it?
+
+Turn Bluetooth off and on and retry. If it still fails, restart the phone and try again. If you have a video showing the lock's indicator lights at power-on, keep it for diagnosis.
+
+---
+### Why does my Lock Pro latch retract twice after one unlock?
+
+Make sure you have another way to enter before testing. Install the latest official firmware if available. If the latch still retracts twice, record the movement and note when it occurred.

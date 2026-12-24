@@ -115,9 +115,10 @@ To enjoy a more pleasant experience with your KATA Friends, please prepare the f
 
 ---
 ### Troubleshooting SwitchBot KATA Friends Won't Charge
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+Place KATA Friends on the dock manually. Compare the charging icon in its eyes with the charging status in the app. Then lift it off and check whether the empty dock's white light stays on.
+
 Make sure the nest is properly plugged into a power source (When the nest is connected to power, the indicator light will remain solid white.).
 Try unplugging the nest, then plugging it back in.
 Please check the charging terminals of the KATA Friends unit and the nest for any dirt or damage. If necessary, clean the charging terminals with a soft cloth and then manually dock the KATA Friends to see if the issue improves.
@@ -201,7 +202,6 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot KATA Friends Firmware Upgrade Failed
-
 Thank you for reaching out to us. We sincerely apologize for the inconvenience caused by our product.
 Regarding this issue, could you please check the following points?
 1. Please use the latest version of the SwitchBot app from the app store. You may not be able to update with the beta version.
@@ -210,6 +210,8 @@ Regarding this issue, could you please check the following points?
 4. There may be failures due to network connection issues, so please wait for some time and try multiple times.
 5. If the power is low, the firmware update cannot proceed. Please charge KATA Friends once before attempting the update again.
 6. After docking KATA Friends in the nest, please try the firmware update once more.
+
+If updating still fails after docking, enable automatic firmware updates and leave KATA Friends connected to stable Wi-Fi overnight. Check the version in the morning. If it has not updated, retry using a phone hotspot.
 
 
 ---
@@ -242,9 +244,10 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### How to Maintain the Wheels of SwitchBot KATA Friends
-
 If the wheels of KATA Friends do not move smoothly or make unusual noises, please perform maintenance:
 Care for the Left and Right Wheels:
+For wheel marks in front of the station, clean the tires first, then clean the floor using a method suitable for its surface.
+
 1. Press the mode switch button and change to "Standby Mode".
 2. Place KATA Friends on a flat, soft surface.
 3. Use dry cloth or maintenance tools to wipe off dust and dirt from the surface, and carefully clean detailed areas with a cotton swab. If necessary, you may also use wet wipes.
@@ -322,9 +325,10 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot KATA Friends Display the Error Message "Neck movement issue".
-
 Thank you for reaching out to us. We sincerely apologize for the inconvenience caused by our product.
 Regarding this issue, could you please check the following points?
+Check whether the outfit restricts head movement. Remove it and test again before recording a video.
+
 1. Could you please provide a video showing the condition of the KATA Friends when the error message is displayed?
 
 
@@ -372,11 +376,12 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting When Issuing Voice Commands to SwitchBot KATA Friends, the Response Is Very Slow, Almost Unresponsive.
-
 Thank you for reaching out to us. We sincerely apologize for the inconvenience caused by our product.
 Regarding this issue, could you please check the following points?
-1. Please check for any available firmware updates by going to SwitchBot app 鈫?KATA Friends 鈫?Gear icon 鈫?Firmware & Battery. If needed, update the firmware to the latest version located near the device.
-2. The environment where KATA Friends is located may be somewhat complex, causing it not to hear your voice. Please try raising your voice and speaking again.  
+Check the conversation language, the name you use to call the device and whether the command is supported. Try again nearby in a quiet room.
+
+1. Please check for any available firmware updates by going to SwitchBot app → KATA Friends → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
+2. The environment where KATA Friends is located may be somewhat complex, causing it not to hear your voice. Please try raising your voice and speaking again.
 3. For words that KATA Friends can understand, please refer to the link below. Please note that more complex words may not be recognized, so we kindly ask for your understanding.
 [https://support.switch-bot.com/hc/en-us/articles/34598446670871](https://support.switch-bot.com/hc/en-us/articles/34598446670871)
 
@@ -420,12 +425,13 @@ Enabling the picture-taking feature under "Customization" on the KATA Friends se
 
 ---
 ### What Voice Commands Can SwitchBot KATA Friends Recognize?
-
 For words that KATA Friends can understand, please refer to the link below. Please note that more complex words may not be recognized, so we kindly ask for your understanding.
 [https://support.switch-bot.com/hc/en-us/articles/34598446670871](https://support.switch-bot.com/hc/en-us/articles/34598446670871)
 
 Note:
 The above voice commands are general examples for reference. KATA Friends can typically recognize commands with similar meanings as well.
+
+Check the command categories under Tips in the app. Similar wording may work, but if a command is not recognized, try the example phrase shown there.
 
 
 ---
@@ -503,17 +509,21 @@ The highest step that KATA Friends can climb is 1.5 cm.
 
 ---
 ### How to Change Sleep Time for SwitchBot KATA Friends
-
 Please change the sleep time for KATA Friends using the following method.
-- Launch SwitchBot app and log in.  
-- Tap KATA Friends.  
-- Tap Routine.  
-- Tap Sleep Time.  
+- Launch SwitchBot app and log in.
+- Tap KATA Friends.
+- Tap Routine.
+- Tap Sleep Time.
 -  Add periods of sleep time.
 
-Note: 
+Note:
 1. KATA Friends may activate during sleep time or sleep mode, in such cases, they will appear drowsy and will fall back asleep after a while.
 2. The default sleep time for KATA Friends is from 11:00 PM to 7:00 AM the next morning. You can extend this sleep period using the SwitchBot app, but if you want to shorten it, you can adjust it to any time between 11:00 PM and 4:00 AM.
+
+Sleep schedules that cross midnight are assigned to the day you go to sleep. For example, a Sunday schedule from 10:30 PM to 11:00 AM the next day ends on Monday at 11:00 AM.
+
+1. In the app, check the scheduled sleep day, bedtime, and wake-up time.
+2. If you want KATA to wake up late on both Saturday and Sunday, set Friday and Saturday schedules to 10:30 PM through 11:00 AM the next day.
 
 
 ---
@@ -626,8 +636,9 @@ Yes, KATA Friends can greet your family when they return home. To enable this fe
 
 ---
 ### Will SwitchBot KATA Friends Grow?
-
 KATA Friends comes with a built-in growth system that lets it change gradually over time as you spend more moments together. It's a lot like having a real pet become part of the family. The more time you spend with your KATA Friends and the more you interact, the more you'll notice it naturally coming closer to you and showing little gestures that feel more affectionate. It slowly grows more comfortable with daily life alongside you. Also, firmware updates help it develop more natural behaviors over time, making your communication feel even smoother. Every now and then, it might even pick up a new way of interacting or surprise you with a fresh little feature. None of this happens by clearing certain steps or reaching specific milestones. It's just a natural process that unfolds as you build a life together. That's how each KATA Friends develops its own unique personality and style of connecting with you. Every KATA Friends also starts with its own distinct personality from day one, so depending on your daily routines and how you interact, you might notice small differences in how yours responds and bonds with you. But the core features are the same across all units. You never have to wonder if yours understands you while another one doesn't. There's no difference like that, so you can feel completely at ease.
+
+Growth does not depend on a fixed level, number of interactions, number of days or a specific task to unlock it.
 
 
 ---
@@ -684,11 +695,12 @@ A friendly reminder:
 Please touch KATA Friends' ears gently during daily use. Pulling or bending the ears too forcefully may affect how they work.
 ---
 ### Troubleshooting: KATA Friends' Ears Move Normally, but SwitchBot App Displays an Error Message Indicating an Ear Malfunction.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
-1. The issue you reported will be fixed through a firmware update. Please check for any available firmware updates by going to SwitchBot app → KATA Friends → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
-*If you have not yet received the new firmware, our team will arrange it later. We appreciate your patience and understanding!
+Check whether the ears actually move normally when the app reports an error. If they twitch, click, barely move or fail to respond, record a video and the time. For an unusual ear shape, take clear photos. Do not force the ears or disassemble the mechanism.
+
+1. Please check for any available firmware updates by going to SwitchBot app → KATA Friends → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
+
 *A friendly reminder: please touch KATA Friends' ears gently during daily use. Pulling or bending the ears too forcefully may affect how they work.
 ---
 ### Troubleshooting: KATA Friends' Ears Don't Move
@@ -879,7 +891,6 @@ By switching accounts in the SwitchBot app as described above, data from the pre
 
 ---
 ### How to Name SwitchBot KATA Friends
-
 KATA Friends can now recognize the custom names given by their owners. To ensure your companion can hear and recognize its new name easily, please keep the following guidelines in mind when choosing a name.
 1. Please use a name that matches the current language of your KATA Friends. For example, if the language is set to English, an English name is required for the best recognition.
 
@@ -902,6 +913,8 @@ KATA Friends can now recognize the custom names given by their owners. To ensure
 - Try a different name that is easier to pronounce.
 - Try speaking a little louder or moving closer to your KATA Friends.
 - Try calling the name a few more times to help the device catch the sound.
+
+You can still use “Hello KATA” after setting a custom wake name.
 
 
 ---
@@ -1355,9 +1368,10 @@ https://support.switch-bot.com/hc/en-us/articles/38040725412247
 
 ---
 ### Troubleshooting: SwitchBot KATA Friends Suddenly Stops Moving While Playing
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+If play stops unexpectedly, check the app for an error message first.
+
 1. If the sensors are blocked, KATA Friends may mistakenly think it is being picked up or that someone is about to pick it up, which may cause it to stop moving. Gently pick it up once, then place it back on a flat, open floor and wait for it to reorient itself.
 2. The wheels may be tangled with hair, dust, or other foreign objects. Please check and clean the wheels in time. If needed, you can also send your KATA Friends in for maintenance.
 https://support.switch-bot.com/hc/en-us/articles/38040453568663
@@ -1434,11 +1448,12 @@ https://drive.google.com/file/d/1xseAt0VJKE8ainKcx8iWWJNiCUbxbvDs/view?usp=drive
 
 ---
 ### Troubleshooting: The Arms of KATA Friends Are Uneven, One Side Higher Than the Other.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+If the arms are at different heights, update the firmware, check for clothing caught around either arm and restart the device.
+
 The issue you pointed out has been fixed with the new firmware. Please check for any available firmware updates by going to SwitchBot app -> KATA Friends -> Gear icon -> Firmware & Battery. If needed, update the firmware to the latest version located near the device.
-*If you have not yet received the new firmware, our team will arrange it later. We appreciate your patience and understanding!
+
 *A friendly reminder: please pick up KATA Friends gently, as shown in the video below. Its arms are designed for gentle interaction, so pulling them forcefully or moving them back and forth too much may affect how they work. Thank you for treating KATA Friends with care.
 https://drive.google.com/file/d/1xseAt0VJKE8ainKcx8iWWJNiCUbxbvDs/view?usp=drivesdk
 
@@ -1518,12 +1533,13 @@ The “Family & Friends” is an additional feature and will not affect KATA’s
 
 ---
 ### What Is the Relationship Between KATA and KATA Friends?
-
 Last Updated: 2026 Jul 31
 
 - **Related Products: KATA Friends**
 
 KATA, NOA, and NIKO are all good friends. NOA and NIKO are companions born from the concept of “KATA.” As KATA Friends, each with their own unique personality, they will accompany you in your daily life.
+
+Noa tends to initiate interactions more often, while Niko tends to be quieter. Individual behavior can vary.
 
 ---
 ### What Should I Do if KATA Friends Consumes Battery Quickly?
@@ -1695,7 +1711,6 @@ After confirming that KATA Friends has entered pairing mode and the Wi-Fi icon i
 
 ---
 ### KATA Friends Can Now Speak Human Language
-
 Last Updated: 2026 Nov 25
 
 Firmware Version: V1.2.058 or newer
@@ -1783,6 +1798,8 @@ KATA Friends will stop right away.
 Press and hold the button on top of KATA Friends for 2 seconds to enter or exit Conversation Mode.
 
 If you do not want KATA Friends to talk for a long period of time, turn off **Earth Mode** in the SwitchBot App. KATA Friends will return to listening without speaking.
+
+For message delivery or a room command in Earth Language, complete mapping and use the exact room name on the map. Check the conversation language and make sure the route is clear. Sleep, low battery or a higher-priority task can interrupt the trip.
 
 ---
 ### How to Interact with KATA Friend?
@@ -2091,3 +2108,77 @@ What should I do if KATA Friends doesn’t respond when I ask it to sing?
 - There may not currently be a song that matches your request—try a different style or mood.
 - Your device version may not meet the feature requirements—make sure the firmware and resource pack have been updated to the version specified above.
 - You can also wait a moment and ask it to sing again.
+
+---
+### How do I change Wi-Fi after setting up KATA Friends?
+
+While KATA Friends is online, open its settings and choose Wi-Fi Settings → Edit Wi-Fi. Select the new network. If it is offline, check for the Wi-Fi icon in its eyes before starting setup. Note any error and the firmware version if the connection fails.
+
+---
+### Why does KATA Friends list a registered face as unregistered again?
+
+To reduce duplicate entries, keep the registered face data and avoid registering multiple photos of the same person.
+
+1. Check the unregistered people list and delete only duplicate face entries you no longer need.
+2. If several face entries belong to the same person, use the face merge feature to combine them into one person.
+3. If you need to delete and register the person again, you can use the original name. However, face recognition may identify the same person as different people when their angle or appearance changes, so registering again is not guaranteed to prevent misidentification.
+
+---
+### Why are some KATA Friends eye colors missing after repair?
+
+Missing eye color options may be restored through a resource update. Eye resources are usually downloaded overnight through the following morning, so KATA Friends needs a stable internet connection during that time. Internal data may be updated without a change to the firmware version number; the version number alone does not indicate whether the resources have been updated. Enable automatic firmware updates, keep KATA Friends connected while it sleeps on its dock overnight and check again in the morning.
+
+---
+### Why did my KATA Friends show an S and go dark when I picked it up?
+
+The S icon means KATA Friends is shutting down. Check whether you accidentally held the power button on the bottom while lifting it. If you did not, or it happens again, note the exact time.
+
+---
+### What should I do if KATA Friends keeps repeating meaningless phrases?
+
+KATA Friends continuously repeating meaningless speech is not expected behavior.
+
+1. Try changing the voice using the voice selection feature in App V10.1, then check whether the behavior improves. If you are using the default energetic voice for Japanese conversations, try switching to the cute voice.
+2. If the behavior occurs again or recurs frequently, speak to KATA Friends while it is talking. Try changing the conversation or asking it to stop speaking, then check whether the repetitive speech stops and normal behavior resumes.
+
+---
+### Why does KATA Friends stop dancing partway through?
+
+To help KATA Friends complete its dance, try the following:
+
+1. Have KATA Friends dance in an open, quiet area, with no objects touching it or obstructing its movements.
+2. During the dance, avoid calling to, gesturing at, or touching KATA Friends, and avoid sending additional commands. Check whether it completes the dance.
+
+Make sure nothing brushes against the left arm. If it still stops, record the entire dance and the time it stopped.
+
+---
+### Why does my gray or white KATA Friends look different in the app?
+
+The color shown in the app may differ slightly from the actual gray or white finish. Compare the device with the color ordered and check whether it has been repaired. The app image alone does not establish that the wrong color was shipped.
+
+---
+### When does Sleep Do Not Disturb turn off the eyes of KATA Friends?
+
+When Sleep Do Not Disturb is enabled, KATA Friends turns off its eye screen a few minutes after it enters sleep mode if the surroundings are dark. Please check that the device is in sleep mode, Sleep Do Not Disturb is enabled in the app, and the surroundings are dark. Then wait a few minutes and check the screen.
+
+---
+### How do I dress my KATA Friends avatar using an official outfit tag?
+
+Update the app, then scan the QR code on the tag of an officially designated outfit to dress your virtual avatar.
+
+1. Open the device’s detail page in the app. Tap the top-right corner of the virtual avatar to open the wardrobe, then tap the scan icon in the top-right corner.
+2. Scan the QR code on the outfit tag. Once the matching outfit appears on your avatar, tap Save. Keep the QR code somewhere safe; each code can be bound to only one account and cannot be bound to another account afterward.
+
+---
+### What if KATA Friends walks too slowly or too quickly?
+
+In the KATA Friends app, check the “Slow Walk” setting according to the issue:
+- If the device is walking too slowly, turn off “Slow Walk” and check its speed again.
+- If it is walking too fast or you’re concerned it could trip a child, turn on “Slow Walk” to reduce its speed. Keep the device away from areas where children are running or playing.
+
+---
+### What is the field of view of the KATA Friends camera?
+
+The camera’s field of view (FOV) is 115° diagonally, 97.5° horizontally, and 79.1° vertically. These figures describe the lens’s viewing range. The camera is positioned low on the nose and angled, so whether KATA Friends can see or respond to someone also depends on their position and height, lighting, and the device’s status.
+
+If you’re checking where to stand, an adult can try standing about 1–3 m (3–10 ft) directly in front of the device. If you’re too close, step back a little or crouch so your face is more likely to be in view. Occasionally seeing someone without a noticeable movement or sound is expected.

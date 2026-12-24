@@ -565,12 +565,13 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot Battery Circulator Fan's Battery Lasts Only a few Hours
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
 1. Please review the link below for information on the operation time of the battery circulator fan.
 [https://support.switch-bot.com/hc/en-us/articles/25125725966231](https://support.switch-bot.com/hc/en-us/articles/25125725966231-About-the-Operation-Time-of-SwitchBot-Battery-Circulator-Fan)
 2. When fully charged and used without oscillation at fan speed 2, the circulator's battery lasts approximately 30 hours. If the battery only lasts a few hours, please fully charge the circulator, set it to no oscillation and fan speed 2, and check its duration.
+
+At speed 2 with oscillation off, about 27 to 33 hours is typical on a full charge. This allows for about 10% variation around 30 hours.
 
 
 ---

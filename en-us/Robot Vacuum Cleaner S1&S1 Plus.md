@@ -597,5 +597,12 @@ Applicable Products: Switchbot Robot Vacuum Cleaner S1 Plus
 
 An installation photo of the dust bag
 
+---
+### What should I do if the S1 stops with a main brush motor error?
 
+Stop cleaning and turn off the S1. Remove the main brush, clear any debris and tangled hair, then reinstall the brush securely. Turn the robot back on and try cleaning again. If the error returns, stop cleaning and record the error message.
 
+---
+### What should I check after an S1 Plus main brush motor error?
+
+Stop cleaning and turn the side power switch to O (off). Clear hair and debris from the main brush, suction inlet and dustbin. Refit the components, switch to I (on) and recharge if necessary before testing. If the error returns, stop and record a video of the issue.

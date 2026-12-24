@@ -70,6 +70,7 @@ Maximum Detection Range(Horizontal): 90°
 
 ---
 ### Contact Sensor: Using Go-Out Mode and Go-in Mode to Automate Your Home
+History may not label an event as Go-Out or Go-In. Test the automation itself: with Go-Out Mode as the condition, press the sensor button or trigger motion, then open the door within the configured interval. Check whether the assigned action runs.
 
 Using Go-out mode or Go-in Mode to trigger automation or a SwitchBot Scene could easily control the home appliances by opening or closing a door.
 

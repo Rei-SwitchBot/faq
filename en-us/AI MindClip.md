@@ -484,7 +484,6 @@ You can go to AI Mind Clip feature page > **Settings** > **Summary Preferences**
 
 ---
 ### Does AI MindClip Support Speaker Diarization or Voiceprint Recognition?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
@@ -494,6 +493,8 @@ Yes. AI MindClip supports planned speaker diarization. You can register voicepri
 This feature may be affected by recording quality, the number of speakers, and background noise.
 
 You can go to the**AI Mind Clip feature page > Settings** > **Summary Preferences** > **Voiceprint Settings** to set it up.
+
+Check that each voice is clear and loud enough. If a speaker is still misidentified, take a screenshot of the incorrect attribution.
 
 ---
 ### Can Summary Templates Be Matched Automatically?
@@ -607,10 +608,11 @@ You can go to **Settings** > **Summary Preferences** > **Default Template** > **
 
 ---
 ### Why Is the Start Recording Button in the App Grayed Out?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+If the record button is missing, sign out and back in. If it is grayed out, check the device connection. Try Find Device: if the device rings but recording fails, the device is reachable.
 
 This usually happens because the device is not connected to the app. To start recording from the app, the device must be online and connected properly.
 
@@ -710,10 +712,11 @@ A single imported audio file can be up to 8 hours long. Files longer than this l
 
 ---
 ### Why Can’t the Device Record When the Battery Is Low or the Device Is in an Abnormal State?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+Please check that the AI MindClip has enough battery, that the recording switch is in the correct direction and position, and that the device has been added in the app. You can also try starting a recording in the app.
 
 When the device is in an abnormal state, such as a system fault or low battery, it prioritizes data and hardware safety, so recording cannot be started.
 
@@ -721,10 +724,11 @@ Please charge the device first or resolve the abnormal state.
 
 ---
 ### What Should I Do if the Connection Is Unstable or the Device Cannot Connect?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+For a red Bluetooth icon, check Bluetooth permissions, move within one meter and fully close and reopen the app. If disconnected during recording, reopen the device page and note whether this happens every time or only occasionally.
 
 Please check the following:
 
@@ -753,10 +757,11 @@ In addition, after transfer starts, as long as the MindClip App keeps running in
 
 ---
 ### What Should I Do if Bluetooth Transfer Suddenly Stops?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+If transfer won’t start, check Bluetooth permissions and pull down to refresh the file page. If Charge-to-Cloud is enabled while charging, wait a few minutes and check again. If transfer stalls, note the progress and time, move within one meter and avoid interference. If still stuck, hold the pairing button for at least 10 seconds to restart.
 
 Please check the following first:
 
@@ -768,10 +773,11 @@ After confirming the above, pull down to refresh the device list, reconnect the 
 
 ---
 ### What Should I Do if Hotspot (AP) Connection Fails?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+If AP mode won’t start, check the device connection and fully close and reopen the app. If AP mode starts but the phone won’t connect, check Wi-Fi and the app’s network permissions.
 
 Hotspot connection is usually stable.
 
@@ -783,10 +789,11 @@ If the connection occasionally fails, it may be affected by distance, surroundin
 
 ---
 ### What Should I Do if Hotspot (AP) Transfer Is Slow?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
+
+For slow AP transfers, keep the transfer screen in the foreground and check whether the phone is automatically switching networks.
 
 Hotspot transfer speed may be affected by factors such as the distance between the device and your phone, surrounding wireless signals, and environmental interference.
 
@@ -841,7 +848,6 @@ If you want to maintain faster transfer speed, we recommend that you:
 
 ---
 ### Why Is Transcription Accuracy Low?
-
 Last Updated: 2026 Aug 14
 
 - **Related Products: SwitchBot AI MindClip**
@@ -857,6 +863,8 @@ Transcription accuracy can be affected by several factors, such as:
 For better transcription results, we recommend using the device in a relatively quiet environment and placing it close to the main speaker.
 
 We will also continue optimizing the transcription model to improve recognition accuracy in different scenarios.
+
+If the source is quiet, increase the volume and retest within three meters. For technical terms, enable the glossary, add custom words and retest. If errors persist, save a screenshot of the affected passage.
 
 ---
 ### Why Is the AI Summary Too Long, Too Short, or Missing Some Information?
@@ -914,7 +922,6 @@ When the upload is complete, it only means the file has been uploaded successful
 
 ---
 ### AI MindClip OpenAPI Introduction
-
 Last Updated: 2026 Aug 20
 
 - **Related Products: SwitchBot AI MindClip**
@@ -1014,6 +1021,8 @@ OpenAPI is an advanced feature and usually requires some technical setup. You ca
 
 Tools and documentation are available here: [https://www.npmjs.com/package/@switchbot/openapi-cli](https://www.npmjs.com/package/@switchbot/openapi-cli)
 
+If Developer Options do not appear, update and reopen the app. In My Profile → Settings → About, tap the version number itself at least five times, not just the row. Keep your token private.
+
 ---
 ### Will There Be a Web or Desktop Version in the Future?
 
@@ -1066,10 +1075,11 @@ To set it up, open the app and go to **device icon in the upper-left corner > Su
 
 ---
 ### What Should I Do if the App Detects the Device but Cannot Connect, Register, or Add It?
-
 Last Updated: 2026 Aug 28
 
 - **Related Products: SwitchBot AI MindClip**
+
+If the device appears but won’t connect, fully close the app, including in the background, and reopen it first.
 
 1. If the device is blinking with orange‌ light, please charge the device for about 30 minutes first and then try again.
 2. Try restarting Bluetooth on your phone.
@@ -1375,20 +1385,22 @@ This integration requires sending the Token and Secret in the conversation. Only
 
 ---
 ### What Should I Do If a Recording Fails to Transfer or the File Is Incomplete?
-
 Last Updated: 2026 Nov 4
 
 - **Related Products:** SwitchBot AI MindClip
+
+If a transferred file is missing or its size or duration is incorrect, refresh the list and reopen the app before transferring it again.
 
 1. Try using a different transfer method.
 2. Restart the device, then transfer the recording again.
 
 ---
 ### What Should I Do If I Cannot Add the Device or Connect via Bluetooth?
-
 Last Updated: 2026 Nov 23
 
 - **Related Products:** SwitchBot AI MindClip
+
+If the scan finds nothing, charge the AI MindClip, scan again and compare with another phone.
 
 1. Make sure the device has sufficient battery power.
 2. Place your phone close to the device.
@@ -1397,22 +1409,24 @@ Last Updated: 2026 Nov 23
 
 ---
 ### What Should I Do If the Firmware Update Fails?
-
 Last Updated: 2026 Nov 18
 
 - **Related Products:** SwitchBot AI MindClip
+
+If progress stops at 10%, check the battery separately. The update requires at least 10% battery. If below that, charge to at least 30% before retrying. Try another network if progress still stalls.
 
 1. Make sure the device has sufficient battery power. Restart the device, then try updating the firmware again.
 2. In the app, go to **Wi-Fi Settings → Edit** and connect the device to a different network. We recommend trying your phone’s hotspot first.
 
 ---
 ### Why Doesn’t the Charging Indicator Light Up When I First Receive the Device?
-
 Last Updated: 2026 Nov 19
 
 - **Related Products:** SwitchBot AI MindClip
 
 Press the pairing button on the lower-right side of the device once to activate it. The charging indicator should then operate normally.
+
+If the light stays off after exiting shipping mode, test another adapter and cable, one at a time.
 
 ---
 ### What Are the Limitations of the Unlimited Plan?
@@ -1427,3 +1441,45 @@ Last Updated: 2026 Sep 24
 4. The service may be suspended or restricted if the daily limit is reached or abnormal usage is detected.
 
 For more information, please refer to the [Official Subscription Terms of Service](https://www.switch-bot.com/pages/switchbot-aimindclip-subscription-terms-of-service).
+
+---
+### What if my AI MindClip stops turning on after use?
+
+If the device was submerged, do not charge it or try to power it on. Otherwise, charge it with a 5 V/2 A adapter for at least 10 minutes and look for a slow white flash. Try a different cable and adapter. If it still does not respond, hold the pairing button for at least 10 seconds.
+
+---
+### Why does AI MindClip report an incorrect Wi-Fi name or password?
+
+Try setup near the router. Check the exact 2.4 GHz network name and password. If both bands share a name, separate them for testing. Check the router’s MAC allowlist and test with another compatible network or hotspot.
+
+---
+### Why doesn’t AI MindClip upload to the cloud while charging?
+
+Please check the following to troubleshoot cloud uploads while charging with your AI MindClip:
+
+1. Make sure the cloud upload while charging feature is enabled.
+2. Check that the device is properly connected to power.
+3. Make sure the Wi-Fi network is added on the cloud upload while charging Wi-Fi list page in the app, and that the Wi-Fi network available where you are charging matches the one configured in the app.
+
+If uploading starts but is slow, move closer to the router or try a configured network with a stronger signal.
+
+---
+### Why does AI MindClip show 0% in the app with a steady white light?
+
+Please restart your AI MindClip and check its battery level in the app again.
+
+1. Press and hold the pairing button for at least 10 seconds to force-restart the device.
+2. Check whether the battery level shown in the app is still 0%.
+
+If the reading stays at 0%, take a screenshot of the battery page.
+
+---
+### Why don’t I receive a notification when AI MindClip finishes a summary?
+
+If you receive no phone notification after a summary is completed, please check the notification settings below and then sign out of the AI MindClip app and sign back in.
+
+1. On your phone, go to Settings > AI MindClip > Notifications and make sure “Allow Notifications” is on.
+2. In the AI MindClip app, go to Me > the notification icon in the upper-right corner > the settings icon in the upper-right corner > Notification Management. Find your device and turn on the relevant notification types.
+3. If you use an Android phone, also check Settings > Notification Center (or a similarly named menu) and make sure lock screen notifications are enabled. Then go to Settings > Apps > AI MindClip > Notification Management and make sure “Allow lock screen notifications” is enabled. Menu names may vary by phone.
+
+If this persists, record a video showing the notification settings and completion screen.

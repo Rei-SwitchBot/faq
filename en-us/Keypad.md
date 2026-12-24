@@ -1581,14 +1581,13 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot Keypad Touch Battery Drains Very Quickly
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+Below 0°C, battery life may be significantly shorter. CR123A batteries can show 100% for a long time and then drop quickly. Lock or unlock once using Keypad Touch before checking the reading again.
+
 Please check for any available firmware updates by going to SwitchBot app → Keypad Touch → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
 Please make sure you are using two Panasonic or SwitchBot original CR123A 3V batteries.
 Remove and reinsert the batteries of the Keypad Touch, then operate the Lock product again.
-Delete the Keypad Touch from SwitchBot app, and re-add it.
-Note: Deleting the Keypad Touch from the app will automatically erase all registered passwords, fingerprints, and NFC cards.
 
 ---
 ### Troubleshooting cannot add an NFC card made by another company to SwitchBot Keypad Touch
@@ -1929,3 +1928,17 @@ Regarding this issue, could you please provide us with a photo showing the issue
 Last Updated: 2026 Nov 25
 
 [Browse all Keypad FAQs](https://support.switch-bot.com/hc/en-us/sections/45266489568407)
+
+---
+### Why is the time in my Keypad or Keypad Touch history incorrect?
+
+Check the time zones on your phone and keypad. After the keypad clock has been synchronized, lock or unlock once using the keypad. Compare the time of that operation with the new entry in the keypad history, not the lock history.
+
+---
+### Why does Keypad Touch show Unknown Fingerprint after a successful unlock?
+
+Please check the registered fingerprint names and try saving a name again without deleting any fingerprints:
+
+1. In the Keypad Touch device settings, open Fingerprint Management and check whether the names in the registered fingerprint list display correctly.
+2. Edit the name of any registered fingerprint and save it. You can save it using the same name it already has.
+3. Unlock the device with that fingerprint, then check whether its name appears correctly in the new history record.

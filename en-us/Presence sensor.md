@@ -321,3 +321,7 @@ If you have any other questions, please do not hesitate to contact us.
 Please refer to the link below to verify the installation guide for SwitchBot Presence Sensor.
 https://support.switch-bot.com/hc/en-us/articles/39816461206295
 
+---
+### Can I turn off only Local Linkage execution alerts on Presence Sensor?
+
+No. Presence Sensor currently has no separate switch for Local Linkage execution alerts. General notification settings are not a dedicated control for these alerts.

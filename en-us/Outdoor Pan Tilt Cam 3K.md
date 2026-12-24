@@ -235,3 +235,8 @@ A weatherproof outlet like the one shown below is commonly used for outdoor inst
 We recommend keeping the power adapter securely connected to an indoor outlet. Use an extension cable to route the power cable outdoors through a nearby window.
 
 The power cable is thin, so the window can usually still be closed and locked. Make sure the cable is not pinched, sharply bent, or damaged when closing the window.
+
+---
+### Why do cloud events on Outdoor Pan/Tilt Cam 3K have thumbnails but no playable video?
+
+Reconnect power and wait for the camera to come online. Compare live view and recordings from other times. Exit live view, trigger a new event and wait for it to finish. Play it from the cloud list. If it plays, uploads are working for new events. Note the affected times and capture the unavailable recording screen.

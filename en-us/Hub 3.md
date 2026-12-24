@@ -1549,3 +1549,23 @@ Once completed, touch the Custom buttons on the Hub 3/Hub 4 unit and the devices
 ![](https://support.switch-bot.com/hc/article_attachments/31503017465239)
 
 Press the left or right key on the Hub 3 main unit to view configured devices.
+
+---
+### What if Hub 3 responds slowly to changes in light?
+
+Install the latest available firmware and test the light sensor again under the same conditions. Do not reset the Hub or start firmware recovery solely because the response is slow.
+
+---
+### Why aren't my Hub 3 custom button settings showing in the app?
+
+Update the SwitchBot app from your app store and reopen it. Check the device page for the same Hub 3 you configured. If the settings still differ, note the button, expected action and time of the change.
+
+---
+### Why are Hub 3 buttons still dim after I adjust the display brightness?
+
+The screen and buttons have separate brightness settings. Adjust each setting independently and check the buttons from directly in front of Hub 3. A brighter screen does not mean the button lights have changed.
+
+---
+### Why is the Hub 3 motion sensor triggered unexpectedly?
+
+Pets and temperature changes near heaters or vents can trigger the sensor. Check its placement and what moves or changes temperature within its detection range.

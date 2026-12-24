@@ -184,18 +184,13 @@ If you have any other questions, please do not hesitate to contact us.
 Note:
 Please use the latest version of the SwitchBot app from the app store. You may not be able to pair with the beta version.
 
+---
+### Why can't I select my air conditioner remote on Home Climate Panel?
 
+To add an air conditioner remote to your Home Climate Panel, please check the following:
 
+1. If you’re using a Home Climate Panel shared with you, use the owner account that originally added the panel to learn the air conditioner remote.
+2. Make sure the Home Climate Panel and the Hub that learned the air conditioner remote are in the same home in the SwitchBot app. If they’re in different homes, move them into the same home and try again.
+3. If you have a Hub 2, use it to learn the air conditioner remote. Then open the Home Climate Panel control screen, tap “Log in device” or “Add device,” and select the air conditioner remote.
 
-
-
-
-
-
-
-
-
-
-
-
-
+Air conditioner remotes learned with Hub Plus are not currently supported on the Home Climate Panel.

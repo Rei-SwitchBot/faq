@@ -1022,3 +1022,13 @@ Please check the following link for a list of devices compatible with the Univer
 
 SwitchBot Universal Remote does not have a hardware-based factory reset method. After you delete Universal Remote from the SwitchBot app, the synced devices will remain stored on Universal Remote, so you can continue controlling them.
 **If you would like to clear the devices synced to Universal Remote and achieve an effect similar to a factory reset, you can delete Universal Remote from the SwitchBot app first, then add it back to your account.**
+
+---
+### What if Universal Remote cannot pair with a third-party Bluetooth HID device?
+
+Briefly press the recessed button next to the charging port with a SIM eject tool to restart Universal Remote. Do not hold it down. Retry Bluetooth pairing and check whether the device responds.
+
+---
+### Why don’t the Virgin Media V360 buttons work on Universal Remote?
+
+Universal Remote does not currently support the Virgin Media V360 set-top box. This is why its buttons do not respond.

@@ -172,3 +172,47 @@ If you have already provided this information, our team will review it and follo
 
 Note:
 When you log out and back into the SwitchBot app, the token automatically updates with a validity of about 1 hour. To refresh the token, simply log out and log back in.
+
+---
+### Why am I missing messages or push notifications in the SwitchBot app?
+
+Check Message Center first. If the message is missing, note the device and event time. If the message is there but no alert appeared, check notifications in both the app and phone settings, including banner display. Restart your phone, toggle Bluetooth and reopen the app. Sign out and back in if needed.
+
+---
+### Why do the owner and a home member see different device states?
+
+Update both phones to the same current SwitchBot app version and compare the shared device again. If error 2186 appears, record the discrepancy and error code. Do not change account regions as a troubleshooting step.
+
+---
+### Why won't my devices, scenes or rooms stay in the order I set?
+
+Sign out of the SwitchBot app and back in. On the Home screen, press and hold the card, edit its position and save. Pull down to refresh and check that the order is retained in the selected home. If not, record the steps and app version.
+
+---
+### Why doesn't the Home screen match the device's actual state, including in Dark Mode?
+
+Sign out and back in, update the app and compare the Home screen with the device again. If they still differ, capture the screen and a photo or video of the device in the same state. Note whether the mismatch occurs only in Dark Mode.
+
+---
+### Why did a device disappear from a shared home?
+
+Update the SwitchBot app, especially if it is older than version 9.2. Restart the app, select the shared home and check the device list again.
+
+---
+### How do I unsubscribe from marketing emails or app notifications?
+
+For email, use the unsubscribe link at the bottom of the message. For app notifications, open Message Center → Settings → Marketing Information and turn it off. This does not unsubscribe you from emails.
+
+---
+### Why is Bluetooth permission for SwitchBot missing from iPhone settings?
+
+Check whether Bluetooth Sharing is restricted in your iPhone settings:
+
+1. Go to Settings → Screen Time → Content & Privacy Restrictions → Bluetooth Sharing.
+2. If Bluetooth Sharing is restricted, set it to “Allow” or “Allow Changes.”
+3. Try the action that previously failed again.
+
+---
+### Why is the top of the full-screen camera view blurry on my iPad or iPhone SE?
+
+On an iPad or iPhone SE running iOS 27, check that the SwitchBot App is version 10.12 or later. Update it if needed and reopen the live view in full screen.

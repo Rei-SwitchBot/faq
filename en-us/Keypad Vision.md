@@ -569,12 +569,7 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting: Even Though I Have Unplugged the Charging Cable, SwitchBot App Still Indicates That the Keypad Vision Is Charging.
-
-Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
-Regarding this issue, could you please check the following points?
-1. Please check for any available firmware updates by going to SwitchBot app → Keypad Vision → Gear icon → Firmware & Battery. If needed, update the firmware to the latest version located near the device.
-*If you have not yet received the new firmware, our team will arrange it later. We appreciate your patience and understanding!
-2. Try unplugging and reconnecting the charging cable a few times to see if that improves the situation.
+Check Firmware & Battery in Keypad Vision settings. Update to V29 or later if available. Unplug and reconnect the charging cable, then unplug it again and check the status in the app.
 
 ---
 ### Will Fast Unlock Affect Facial Recognition on SwitchBot Keypad Vision?
@@ -619,3 +614,8 @@ Firmware Version: V2.9 or newer
 1. Make sure the firmware version is up to date.
 2. If the average daily battery consumption is more than 5%, try lowering the sensitivity to the minimum level.
 3. If the battery still drains quickly after adjustment, check whether you receive frequent device wake-up banner notifications in the SwitchBot App, and provide relevant screenshots.
+
+---
+### What if some Keypad Vision buttons respond only intermittently?
+
+Note which buttons are affected. If the app connects, open Keypad Vision → Settings → Firmware & Battery nearby, install the latest available firmware and test those keys again. Do not try to update while the app cannot connect.

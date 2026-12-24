@@ -32,14 +32,7 @@ If you experience any issues with the compatibility or installation of the Garag
 
 ---
 ### Troubleshooting: Even After Tapping Open, the Garage Door Still Shows as Closed in SwitchBot App.
-
-Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
-We will forward your feedback to our R&D team for further investigation, and would appreciate it if you could share the following information:
-- How are you currently controlling the garage door opener?
-- Photos showing how the reed switch is installed and how the garage door is wired.
-
-If you have any other questions, please let us know, and we'll try to accommodate your request as soon as possible.
-*We kindly ask that you provide feedback via the SwitchBot app first if you haven't done so yet. This allows us to access the operation logs and investigate the issue more thoroughly for you.
+Move the magnet more than 3 cm away from the reed switch. The app should show the door as open. If it still shows closed, note the actual gap and take a screenshot. Also take photos showing the sensor placement and visible wiring without disturbing the installation.
 
 ---
 ### What Should I Do if Garage Door Opener Appears as Relay Switch 1 in HomeKit and Does Not Show the Garage Door Status?
@@ -105,3 +98,13 @@ Last Updated: 2026 Aug 14
 For customer safety and to prevent the garage door from being opened accidentally due to unintended voice commands, we currently restrict opening the garage door directly through Siri.
 
 Please use Siri to close the garage door only when it is safe to do so.
+
+---
+### Why can Alexa discover Garage Door Opener but not select it as a routine action?
+
+Alexa can detect your Garage Door Opener, but Alexa’s safety restrictions prevent it from being selected as an action in a standard routine. Device visibility, voice control with a security PIN, and routine actions are separate capabilities.
+
+---
+### Why does Garage Door Opener log multiple events for one opening and closing cycle?
+
+Set the opening time to the actual time the door takes to open. If duplicate events persist, check that the sensor is secure and the magnet is less than 2.5 cm from it when closed. Take a photo of the installation.

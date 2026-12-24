@@ -532,12 +532,13 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot Ceiling Light Pro Frequently Goes Offline.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
+For recurring disconnections, check whether the timing matches the router's DHCP lease renewal. If the router combines bands, test a separate 2.4 GHz network. If available, compare 802.11 b/g/n compatibility mode with mixed b/g/n/ax mode.
+
 1. Please check if you are turning off the ceiling light daily with the wall switch, as this will cause the device to power off and appear offline in the app.
-2. Please keep the distance between the ceiling light pro and the Wi-Fi router within 5-10 meters as much as possible.  
-3. Reconnect the ceiling light pro to Wi-Fi by navigating in the SwitchBot app 鈫?Ceiling Light Pro 鈫?Gear Icon 鈫?Wi-Fi Settings.  
+2. Please keep the distance between the ceiling light pro and the Wi-Fi router within 5-10 meters as much as possible.
+3. Reconnect the ceiling light pro to Wi-Fi by navigating in the SwitchBot app → Ceiling Light Pro → Gear Icon → Wi-Fi Settings.
 4. If you have other SwitchBot Wi-Fi devices, please check whether the Wi-Fi connection has stabilized.
 
 
@@ -932,3 +933,8 @@ Video: https://youtu.be/rouyr0OfHok
 SwitchBot's infrared (IR) remote code database is typically updated every six months. However, we regret to inform you that we cannot guarantee your specific appliance brand or model will be supported in the next update. Rest assured, we will carefully record your device type, brand, and model, and share this information with our R&D team to work toward future compatibility. We appreciate your understanding.
 Please note that even if your appliance is not currently in our IR database, you may still be able to use it with Hub by learning your remote via **"Learn Buttons"** or **"Others"** in the app. We encourage you to give these methods a try.
 If you have any further questions, feel free to contact us anytime. We're happy to help!
+
+---
+### Why doesn't Ceiling Light Pro respond to my voice assistant?
+
+Turn off Bluetooth on your phone and try controlling the light in the SwitchBot app. If it works, the light has internet access. Otherwise, restore its Wi-Fi connection first. Update the app and light firmware, then reconnect the voice assistant service and retry.

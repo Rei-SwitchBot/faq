@@ -92,3 +92,13 @@ Troubleshooting
 - [What Should I Do if Standing Circulator Fan Responds but Does Not Blow Air When Turned On in Apple Home?](https://support.switch-bot.com/hc/en-us/articles/42514567373335)
 - [Why Can SwitchBot Standing Circulator Fan Only Return to a Level Position During Vertical Oscillation?](https://support.switch-bot.com/hc/en-us/articles/41139239670807)
 - [What Should I Do if SwitchBot Standing Circulator Fan Does Not Oscillate?](https://support.switch-bot.com/hc/en-us/articles/41051165833623)
+
+---
+### Why don't the head and base of my Standing Circulator Fan face the same way?
+
+Please turn off the Standing Circulator Fan and unplug it before checking the assembly. If the connection between the fan head and support rod can be disassembled normally, swap the positions of the original first and second support rods, then reassemble the fan and check whether the head and base face the same direction and whether the connection is seated properly. Do not force the parts apart. If the joint will not come apart normally or the gap remains, record a video showing the joint and gap.
+
+---
+### Why do I hear a high-pitched sound when the Standing Circulator Fan night light is on?
+
+If the high-pitched sound occurs only while the night light is on, turn off the night light and check whether the sound stops. This can be used as a temporary workaround. Check whether the noise comes from the fan itself or its power supply.

@@ -3340,3 +3340,11 @@ If you have a Water Station on each floor
 4. If that floor has no station for dust collection and drying, carry the robot back to the Auto-empty Station (S10 or S20) or Multi-Functional Station (S30) and use the app to empty the dustbin and dry the mop.
 
 On a floor without a station for dust collection and drying, the robot may announce that it could not return to the station. This is expected.
+
+---
+### Why are the S10 water station maintenance buttons missing?
+
+The wash mop, drain wastewater, and add clean water buttons usually appear or become available only when your Floor Cleaning Robot S10 is docked at the water station.
+
+1. Dock the S10 at the water station, then check whether the buttons appear or are available in the app.
+2. On the S10 device page, look for “Water Station” or “Maintenance.” The entry may also be in the bottom function bar or under “More.”

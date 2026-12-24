@@ -1769,10 +1769,11 @@ Last Updated: 2026 Aug 26
 
 ---
 ### What Should I Do if Outdoor Spotlight Cam Cannot Be Charged With a Type-C Power Cable?
-
 Last Updated: 2026 Aug 26
 
 - **Related Products: Outdoor Spotlight Cam**
+
+Check whether the adapter stops supplying power after a full charge. Try another 5 V/2 A adapter and USB cable and check whether the battery level rises.
 
 1. Try charging the device with another 5V/2A charger and check whether the issue improves.
 2. After using another charger, wait for 1 minute and check whether the light starts flashing.

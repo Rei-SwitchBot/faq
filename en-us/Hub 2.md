@@ -719,7 +719,6 @@ Available SwitchBot Hub Models
 
 ---
 ### SwitchBot Hub 2 Alexa Setup Guide
-
 Last Updated:
 
 2024 Feb 1
@@ -727,6 +726,8 @@ Last Updated:
 Related Products: SwitchBot Hub 2
 
 SwitchBot App Version: 7.10 or newer
+
+If Hub 2 was shared with you and Alexa cannot discover it, ask the owner to relink the SwitchBot skill using the owner's SwitchBot account. Then run device discovery again.
 
 1．
 
@@ -1871,3 +1872,8 @@ Last Updated: 2026 Aug 19
 This is not a SwitchBot issue. Some Android phones may automatically show a **Scan to Connect** prompt when they detect nearby devices that meet the Matter standard, inviting you to enable Matter.
 
 Tap **Later** in the lower-left corner of the screen, then tap a button similar to **Turn Off Notifications** on the new page to disable this prompt.
+
+---
+### Why does Hub 2 still show as online after I unplug it?
+
+After unplugging your Hub 2, wait about 10 minutes, then check whether its icon in the SwitchBot app is grayed out, the temperature and humidity show “--℃” and “--%,” and the app indicates that the device is offline. If these offline indicators appear, the app has finished updating the device’s offline status.

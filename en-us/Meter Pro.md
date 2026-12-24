@@ -381,3 +381,8 @@ Last Updated: 2026 Nov 20
 Most of British Columbia, Canada, did not turn clocks back on November 1, 2026. If the clock on your meter is still one hour behind local time, remove the batteries. If your CO2 Monitor is connected to USB power, unplug the cable as well. Restore power, then check the clock on the meter.
 
 If the clock is still an hour behind, [contact SwitchBot Support through the app](https://support.switch-bot.com/hc/en-us/articles/33198242544151). Include your meter model, device ID, and city. Attach a photo of the display and tell us the local time when you took it.
+
+---
+### Why does my Meter Pro monthly CSV include only some dates?
+
+Only temperature data already uploaded to the server is included. Compare the missing dates with the available cloud history and check Hub scanning if applicable. Once the data is available, select the full month again, export and download the CSV before the link expires. Compare the requested and exported date ranges.

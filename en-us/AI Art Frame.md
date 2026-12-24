@@ -459,3 +459,11 @@ Related Product: SwitchBot AI Art Frame 2
 - Open your AI Art Frame 2 in the SwitchBot App and tap the **gear icon** in the top-right corner..
 - Select **“Knock on Frame”** and turn it on.
 - Once enabled, gently tap the frame three times whenever you’d like to display another picture—without opening the App each time.
+
+---
+### Why does my Art Frame look darker than the preview on my phone?
+
+Art Frame uses an e-paper display that reflects ambient light rather than emitting light, so an image may look darker on the frame than in your phone’s Gallery preview. This difference alone does not indicate a display fault.
+
+1. Adjust the frame’s position or the direction of the lighting so daylight or a lamp shines directly onto the screen, then check whether the image looks brighter.
+2. If it still looks dark, try a brighter image with clear contrast and a light-colored background.

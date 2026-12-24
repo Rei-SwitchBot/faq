@@ -933,9 +933,10 @@ SwitchBot App -> Outdoor Spotlight Cam -> Gear Icon -> Basic Settings -> Power M
 
 ---
 ### Troubleshooting Unable to Charge SwitchBot Outdoor Spotlight Cam 2K with Adapter and USB Cable
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding the issue of the camera not charging with the adapter, could you please check the following points?
+Some adapters stop supplying power once the camera is fully charged. Test the 2K camera with another 5 V/2 A adapter and cable before resetting it.
+
 1. Please check if it is possible to charge using another 5V2A adapter and a Type-C charging cable on hand. If you do not have a spare charger, as part of troubleshooting, verify whether the adapter in question can charge your smartphone.
 2. Switch the ON/OFF button to OFF, then switch it to ON again.
 3. Please try resetting the Outdoor Spotlight Camera to see if it resolves the issue. Press and hold the reset button located at the back of the camera for 5 seconds. After resetting, you will hear an audible tone, and the indicator light should change from red to flashing for about 20 to 45 seconds. Please wait for a while until it stops blinking.
@@ -1291,12 +1292,9 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot Outdoor Spotlight Cam 2K Fails to Load Every Time and Does Not Display the Video.
+If Power Saving Mode is off and the camera appears online, try another Wi-Fi network or mobile data before removing the camera. Test with another phone signed in to the same account if possible.
 
-Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
-Regarding this issue, could you please check the following points?
-1. Please remove the Outdoor Spotlight Cam 2K from the app and add it again. When adding it back, make sure to correctly enter the Wi-Fi SSID and password.
-2. Make sure that your smartphone or other Wi-Fi devices are properly connected to the internet. If the video cannot be loaded, try switching Wi-Fi networks or using a personal hotspot.  
-3. If you are using a VPN, please temporarily disable it. Additionally, if you have another smartphone, try logging into the same account with it and checking if the video can be loaded.
+If the first connection after setup fails, check the indicator. For a solid or flashing red light, record the light pattern and stop here. Only continue with the network tests if the light is solid green. Check internet access on your phone and try another network. If you later add the camera again, verify the Wi-Fi name and password.
 
 
 ---
@@ -1318,16 +1316,17 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting SwitchBot Outdoor Spotlight Cam 2K Frequently Goes Offline, Making It Impossible to Watch Videos Normally.
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
-1. If you have other SwitchBot cameras linked to your account, please check if similar issues are occurring.  
+If Power Saving Mode is off, first check that the camera powers on. Connect your phone to the same Wi-Fi and test internet access. Check whether the Wi-Fi password has changed before troubleshooting signal strength.
+
+1. If you have other SwitchBot cameras linked to your account, please check if similar issues are occurring.
 
 2. Please check if the video can be loaded at a distance of 3 meters from the router.
 
 3. If there are wireless electronic devices around the Outdoor Spotlight Cam 2K, communication may be disrupted. Please relocate the Outdoor Spotlight Cam 2K to a different position.
 
-4. If the video cannot be loaded, try switching Wi-Fi networks or using a personal hotspot.  
+4. If the video cannot be loaded, try switching Wi-Fi networks or using a personal hotspot.
 
 5. Please restart the router.
 
@@ -1740,9 +1739,22 @@ How to set your camera to "Events Only": SwitchBot App → Outdoor Spotlight Cam
 3. In battery saving mode, the camera and hub communicate via Bluetooth, so please ensure that the distance between the two devices remains within Bluetooth range.
 4. The battery life estimates provided are based on testing with an average of 10 events per day in front of the camera. More frequent events will result in faster battery consumption. 
 
+---
+### Why did Outdoor Spotlight Cam 2K go offline in Power Saving Mode?
 
+Check that the camera powers on and the Hub is online. Move the camera into the same room as the router and Hub, away from other wireless devices. If it reconnects there, check the distance and obstructions at the original location.
 
+---
+### Why does Outdoor Spotlight Cam 2K report pets when none are present?
 
+Objects that resemble pets can trigger false alerts. Lower the pet detection sensitivity and compare alerts in the same area under similar conditions.
 
+---
+### Why does the Outdoor Spotlight Cam 2K white light stay on at night?
 
+Please change the recording mode on your Outdoor Spotlight Cam 2K from Continuous Recording to Event Recording, then check whether the night-vision white light turns off after the camera enters low-power sleep mode.
 
+---
+### Why can’t I switch my Outdoor Spotlight Cam 2K to Event Recording?
+
+You can switch from Continuous Recording to Event Recording after the camera is detected by a Hub. Please check whether your home has a Hub and, if so, whether it has detected the camera. If the camera has not been detected, restart it and turn Motion Detection off and back on. Once the Hub detects the camera, you can switch to Event Recording.

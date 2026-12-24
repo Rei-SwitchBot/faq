@@ -338,17 +338,7 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting Failed to Update the Firmware of SwitchBot Video Doorbell
-
-Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
-Regarding this issue, could you please check the following points?
-1. Please turn off the router.  
-2. Position the doorbell close to the monitor, and press the "Monitor" button on the main unit multiple times until the video shows up.
-3. Once the video is visible, press the "Monitor" button 3鈥? more times.
-4. Then, turn the router back on, and when the device is connected to the internet, update firmware using the app.
-
-Important Notes:  
-When updating, make sure the smartphone and device are nearby. 
-Perform the update with the doorbell and monitor within 1 meter of each other.
+If the update failed and the monitor cannot show live video, keep both units about 1 m apart. Turn off the router and disconnect the monitor from power for 2 to 3 seconds. Reconnect it. Press the outdoor doorbell button until video appears, then wake the display 3 to 5 more times. If starting from the monitor instead, use its Monitor button. Turn the router back on and wait for the doorbell to come online before retrying the update with your phone nearby.
 
 
 ---
@@ -380,7 +370,6 @@ Apartments: within 5 meters of the entrance (steel)  door with no obstruction. F
 
 ---
 ### Troubleshooting the Monitor Does Not Display the Real Time Video From the Doorbell
-
 Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
 Regarding this issue, could you please check the following points?
 1. Please check the communication between the doorbell and the monitor as follows:
@@ -393,7 +382,7 @@ Villas and Houses: 10 meters away from the entrance (steel) door without any obs
 Apartments: within 5 meters of the entrance (steel) door with no obstruction. For example, near the entrance to the living room.
 https://support.switch-bot.com/hc/en-us/articles/33345537774103
 3. Please avoid connecting to the doorbell simultaneously with the SwitchBot app and the monitor.
-4. Please delete the Video Doorbell from the app and add it again.
+4. If pressing the bell produces no video, unplug the router temporarily. Bring both units together and switch both off, using the outdoor unit’s DIP switch. After one minute turn both on, press the outdoor bell and check the indoor screen. Restore router power after the test.
 5. Installing the doorbell on a metal door can interfere with communication with the monitor, so please install it on a wall or another surface.
 
 ---
@@ -874,13 +863,7 @@ Regarding this issue, could you please check the following points?
 
 ---
 ### Troubleshooting Unable to Hear the Visitor's Voice From the Monitor When the Doorbell Rings.
-
-Thank you for reaching out to us. We sincerely apologize for any inconvenience this may have caused and appreciate the opportunity to assist you.
-Regarding this issue, could you please check the following points?
-1. Please check if the protective seals on the monitor and the doorbell have been removed.
-2. Please place the doorbell near the monitor and check if you can make a call.
-3. Press the doorbell and check if the call sound rings from the monitor. If no sound is heard, the Video Doorbell speaker may malfunction. A replacement is possible within the warranty period.
-4. If you cannot hear the visitor's voice through the monitor, please tap the real-time video of the video door phone in the SwitchBot app, press the call button to speak, and check if you can hear the visitor's voice within the app. If you still cannot hear it, the Video Doorbell speaker may malfunction. A replacement is possible within the warranty period.
+First remove protective film from both units and bring them close together. From the monitor, press Call once to wake it and again to enter “In a call.” From outside, ring the doorbell, wait for video and press Call on the monitor. Test both directions once “In a call” appears. If you still cannot hear the visitor, compare the ringtone and two-way audio in the SwitchBot app to identify which side is silent.
 
 
 ---
@@ -1631,3 +1614,13 @@ Last Updated: 2026 Aug 26
 - **Related Products: Video Doorbell**
 
 1. If only some events have no recordings, this may be related to the network environment where the device is located. When the network connection is poor, uploads may occasionally fail. Please make sure the device is connected to a stable network.
+
+---
+### How can I stop Smart Video Doorbell from providing remote access to my lock?
+
+To prevent the Smart Video Doorbell from providing remote access to the lock, place the doorbell and lock in separate homes in the SwitchBot app:
+
+1. Go to Profile → Home Management → Manage Homes and select Create a Home to create a separate home.
+2. Open the Smart Video Doorbell’s gear settings and change its home to the new one, so the doorbell and lock are assigned to different homes.
+
+Check any linked automations after moving the doorbell. Test whether the lock is still reachable outside Bluetooth range. Other hubs or shared accounts may provide separate access.

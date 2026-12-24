@@ -1261,3 +1261,8 @@ Unlike Hub 2 and Hub Mini Matter, **Hub 3 / Hub 4 can sync up to 30 sub-devices*
 Related Post: [Which Devices Are Compatible With Matter via SwitchBot Hub 3 / Hub 4, Hub 2, and Hub Mini Matter Enabled?](https://support.switch-bot.com/hc/en-us/articles/13282638111127)
 
 8. You can use the buttons of your Hub to trigger automations in Apple Home.
+
+---
+### Why doesn't Hub Mini Matter show temperature or humidity with the sensor cable connected?
+
+The dedicated sensor cable needs no separate registration. Check the Hub Mini Matter device page. Try a sensor cable that works with Hub 2. If you have two cables and both hubs, test each cable on each hub. Note which combinations power on and display readings.

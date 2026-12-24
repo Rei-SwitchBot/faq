@@ -311,3 +311,15 @@ Currently, it is not possible to view the exact amount of usage consumed by an i
 To protect your privacy, SwitchBot does not record or access the content of your conversations processed through OpenClaw. We only record the total usage generated. Therefore, we are unable to provide a detailed usage breakdown for each individual task.
 
 You can view your remaining allowance and overall usage in the SwitchBot App.
+
+---
+### How many simultaneous GATT connections does the AI Hub BLE Proxy support?
+
+The AI Hub supports up to 4 simultaneous GATT connections. When a fifth device connects, the least recently used client is disconnected asynchronously.
+
+---
+### Why can AI Hub return success but no data from /device/services?
+
+The current version cannot distinguish these error states: `POST /device/connect` returns only success (`code 100`) or failure (`connect failed`).
+
+`/device/services` returns `null` until the device has connected successfully and service discovery is complete. The endpoint does not check the connection status and returns `code 100` directly.

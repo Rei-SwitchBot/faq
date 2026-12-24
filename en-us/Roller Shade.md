@@ -483,3 +483,8 @@ Last Updated: 2026 Aug 26
 3. Press and hold the pairing button for at least 15 seconds and check whether the indicator light changes.
 4. If the indicator light does not change, insert a pin into the reset hole near the charging port to reset the device.
 5. If the issue persists after reset, please record a video of the reset process and provide it.
+
+---
+### Why does Roller Shade show solar charging when connected to an adapter?
+
+Fully close the app and reopen it to refresh the status. If solar charging still appears, take photos or a video showing the shade and the connected power source.

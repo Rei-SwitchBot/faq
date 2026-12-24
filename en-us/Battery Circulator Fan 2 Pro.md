@@ -225,3 +225,8 @@ Last Updated: 2026 Nov 20
 Most of British Columbia, Canada, did not turn clocks back on November 1, 2026. If your fan turns on or off an hour earlier or later than scheduled, use the power switch on the bottom of the fan to turn the power off, then back on.
 
 If the schedule is still off by an hour, [contact SwitchBot Support through the app](https://support.switch-bot.com/hc/en-us/articles/33198242544151). Include your fan model, device ID, and city. Tell us the scheduled time and the local time the fan actually turned on or off.
+
+---
+### Why does Battery Circulator Fan 2 Pro still show Charging at 100%?
+
+If the battery is fully charged and the fan is still plugged in, it is normal for the fan and app to continue showing “Charging.” The fan automatically stops charging when the battery is full, so you can continue using it.
