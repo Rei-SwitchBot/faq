@@ -145,8 +145,9 @@ Yes, upgrades are supported. The purchased Premium Plan will automatically activ
 2. Activate the Premium Plan in SwitchBot app
 3. When the Essential Plan expires, the Premium Plan will be automatically activated
 
-Note:
-If you wish to stop your current plan and switch to the new one immediately, we will escalate the matter to our R&D team for assistance. However, please note that refunds for the previous plan cannot be issued.
+Check the active plan and its validity period in the app; the actual redemption result determines when each plan takes effect. Plans begin in activation order, and you can’t choose a custom start date.
+
+Switching early means giving up the remaining benefits of the current plan. The previous plan is nonrefundable.
 
 
 ---
@@ -1398,6 +1399,8 @@ Regarding this issue, could you please check the following points?
 1. Upon purchasing the companion care plan, you will receive a redemption code in the inbox of the email address used for the purchase. If you do not see the email in your inbox, please confirm that the email address is correct, or check your spam folder.
 2. Emails sent to Apple email addresses, such as mac.com, icloud.com, or me.com, may be rejected in some cases. To ensure that you can receive the redemption code successfully, we recommend using a non-Apple email address whenever possible.
 
+Also check whether messages from SwitchBot are blocked in the mailbox used for your purchase.
+
 
 ---
 ### Troubleshooting When SwitchBot KATA Friends Return to Their Nest, They Cause It to Shift Position.
@@ -1589,7 +1592,9 @@ Last Updated: 2026 Jul 31
 
 1. Check whether KATA Friends has been added to another account before. Please use the same account to add the device.
 2. If you want to switch to another account, please remove the device from the original account first.
-3. If this is a brand-new device, please contact us via Feedback in the SwitchBot App.
+3. For a new device or if the original account does not resolve the error, follow the instructions below the error in the app. Once processing finishes, set up Wi-Fi again. If the error persists, take a screenshot.
+
+[Initialization troubleshooting](https://support.switch-bot.com/hc/en-us/articles/42306943175319)
 
 ---
 ### What Should I Do if Photos Taken by KATA Friends Do Not Appear in the Album?
@@ -1965,7 +1970,7 @@ App Version: v10.0.1 or newer
 
 1. KATA Friends will not activate unless it is connected to a network after being powered on. Therefore, please make sure that you connect KATA Friends to a network first after unboxing it.
 
-2. Once the Companion Care for KATA Friends expires, it will enter a dormant state and close its eyes. If the app mistakenly indicates that the Companion Care has expired, please provide the relevant screenshot, and we will assist you through our after-sales service.
+2. Check whether Companion Care has expired. If the status looks incorrect, take a screenshot.
 
 3. KATA Friends close their eyes and settle into their nest during sleep time. We recommend securing they get eight hours of sleep each day, so please consider this if you want to adjust their sleep schedule. Alternatively, you can choose to play with KATA Friends outside of their sleep hours.
 
@@ -1974,7 +1979,7 @@ App Version: v10.0.1 or newer
 5. With firmware version V1.2.075 or newer, if KATA Friends fails to return to charge multiple times, it will sleep in place to save energy and wait for you to find and help it.
 Please manually carry KATA Friends back to the charging dock. You can also follow the troubleshooting steps for return-to-charge issues to help prevent this from happening again.
 
-- The time when KATA Friends kept their eyes closed
+Complete activation and pairing in the app during setup. Allow at least five hours of sleep per day. Update the app and firmware, leave KATA Friends online on the charging dock and check again after one day. If the issue persists, note the time and record a video of the behavior.
 
 ---
 ### How Do I Delete Account Information, Clear Personal Information, or Delete Local Device Data?
@@ -2182,3 +2187,31 @@ In the KATA Friends app, check the “Slow Walk” setting according to the issu
 The camera’s field of view (FOV) is 115° diagonally, 97.5° horizontally, and 79.1° vertically. These figures describe the lens’s viewing range. The camera is positioned low on the nose and angled, so whether KATA Friends can see or respond to someone also depends on their position and height, lighting, and the device’s status.
 
 If you’re checking where to stand, an adult can try standing about 1–3 m (3–10 ft) directly in front of the device. If you’re too close, step back a little or crouch so your face is more likely to be in view. Occasionally seeing someone without a noticeable movement or sound is expected.
+
+---
+### How can I check my KATA Friends Companion Care benefits and validity dates?
+
+After purchasing the service, redeem and activate it in the app to view your current benefits and their start and end dates. A purchase, receipt of a redemption code, and redemption and activation are separate statuses. Once activated, check the “Companion Care” page in the app.
+
+If a regular plan is missing, compare the plan type, dates and remaining benefits with the app. Check the device’s internet connection and reopen the app. If the discrepancy persists, note the time and take a screenshot.
+
+---
+### How do I set up a replacement KATA Friends (overseas version)?
+
+Service-plan transfer is not required for exchanges at physical stores in Japan.
+
+The transfer can restore most of your original data, but your maps will be erased and consumable-life counters will be reset. After receiving the replacement, add it using the same account and app as your original device. Recreate your maps and set up the homecoming greeting and wake-up reminders again.
+
+Enable automatic firmware updates. If a known issue related to an older firmware version occurs after you connect the replacement to the network, leave it on the charging dock overnight. The next day, check that the firmware has updated and test the device again.
+
+---
+### Why does my conversation with KATA Friends (overseas version) end unexpectedly?
+
+If KATA starts a conversation on its own, it is set to last 3 minutes and will end automatically; you can start another conversation. If a conversation ends unexpectedly:
+
+1. Try again on a stable network, or switch to a different network.
+2. Check your remaining conversation time. The overseas version allows about 60 minutes per day and about 20 minutes per conversation. If you reach the per-conversation limit while you still have time remaining for the day, start another conversation. If you have used the daily allowance, try again the next day.
+3. If KATA mistakenly recognizes something it hears as an instruction to end the conversation, start another conversation.
+4. If KATA says, “I’m going to do something else,” wait for its current task to finish before starting another conversation.
+
+If this continues, note the time, who started the conversation, its duration and what KATA did just before it ended. Record a video if possible.

@@ -250,6 +250,12 @@ When Using the S30 Multi-Functional Station
 
 [Restart S30 video](https://drive.google.com/file/d/1PqQl2m-XO4sYf4K_xM7csuTuNG9zKHJM/view?usp=drive_link)
 
+**If filling or drainage still fails at the Multi-Functional Station**
+
+After the [pump check](https://support.switch-bot.com/hc/en-us/articles/44642700670999), inspect the silicone seals for deformation, dirt, debris or gaps. Use the [photos](https://drive.google.com/drive/folders/1qLm_Yq05Up9dlATf2YcOlPWjPlOEt-Th?usp=sharing) to check the dustbin connection with the bin removed, the robot-to-station connection, the connection under the lifted clean water tank, its bottom outlet and both tank connections at the rear.
+
+Following the [video](https://drive.google.com/file/d/1bu4RfPWXS4fdS2SUSimNJBJ3U2qOtUK5/view?usp=sharing), lift out each tank separately and press both firmly back into place. Start simultaneous vacuuming and mopping to test filling and drainage. If downward pressure helps, retest with a light weight such as a water-filled plastic bottle on the tank. If the error persists, also photograph the connections.
+
 When Using the S30 Water Station
 
 1. Check that the clean-water docking silicone plug is correctly installed and not visibly damaged.
