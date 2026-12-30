@@ -510,21 +510,18 @@ The highest step that KATA Friends can climb is 1.5 cm.
 
 ---
 ### How to Change Sleep Time for SwitchBot KATA Friends
-Please change the sleep time for KATA Friends using the following method.
-- Launch SwitchBot app and log in.
-- Tap KATA Friends.
-- Tap Routine.
-- Tap Sleep Time.
--  Add periods of sleep time.
 
-Note:
-1. KATA Friends may activate during sleep time or sleep mode, in such cases, they will appear drowsy and will fall back asleep after a while.
-2. The default sleep time for KATA Friends is from 11:00 PM to 7:00 AM the next morning. You can extend this sleep period using the SwitchBot app, but if you want to shorten it, you can adjust it to any time between 11:00 PM and 4:00 AM.
+1. Open the SwitchBot App and sign in.
+2. Tap **KATA Friends > Routine > Sleep Time**.
+3. Add a sleep period and select the day, bedtime and wake-up time.
 
-Sleep schedules that cross midnight are assigned to the day you go to sleep. For example, a Sunday schedule from 10:30 PM to 11:00 AM the next day ends on Monday at 11:00 AM.
+Since mid-July 2026, the international version of KATA Friends lets you freely set bedtime and wake-up time with firmware **V1.2.064 or later** and SwitchBot App **V9.29 or later**. The default minimum sleep period is **5 hours**. You can set bedtime to 10:30 PM.
 
-1. In the app, check the scheduled sleep day, bedtime, and wake-up time.
-2. If you want KATA to wake up late on both Saturday and Sunday, set Friday and Saturday schedules to 10:30 PM through 11:00 AM the next day.
+**Which day should I select for an overnight schedule?**
+
+Select the day sleep begins. A Sunday schedule from 10:30 PM to 11:00 AM ends on Monday at 11:00 AM. For an 11:00 AM wake-up on both Saturday and Sunday, set the Friday and Saturday schedules to 10:30 PM through 11:00 AM the next day.
+
+This rule determines the wake-up day. It does not explain why KATA Friends might not fall asleep at the scheduled bedtime. If KATA Friends briefly wakes during a sleep period or in sleep mode, it may look drowsy and fall back asleep shortly afterward.
 
 
 ---
@@ -583,11 +580,8 @@ Please note that if a malfunction occurs before you purchase the Premium Plan, t
 ---
 ### How to Put SwitchBot KATA Friends into Sleep Mode
 
-You can put your KATA Friends to sleep using the following methods:  
-鈥?Press KATA Friends' head to switch to sleep mode  
-鈥?Set the sleep time for KATA Friends via the SwitchBot app  
-About KATA Friends' Sleep Time:
-The default sleep time for KATA Friends is from 11:00 PM to 7:00 AM the next morning. You can extend this sleep period using the SwitchBot app, but if you want to shorten it, you can adjust it to any time between 11:00 PM and 4:00 AM.
+- Press KATA Friends' head to switch to sleep mode.
+- To schedule sleep, open **KATA Friends > Routine > Sleep Time** in the SwitchBot App. On the international version with firmware V1.2.064 or later and SwitchBot App V9.29 or later, you can choose the bedtime freely. The default minimum sleep period is 5 hours.
 
 
 ---
